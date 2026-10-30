@@ -7,4 +7,4 @@ cd smartpiproject
 python3 speak.py
 ```
 
-[Home](github.com/kit-o/smartpiproject/wiki)
+[Home](https://github.com/kit-o/smartpiproject/wiki)
